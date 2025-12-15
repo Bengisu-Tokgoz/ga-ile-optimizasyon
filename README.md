@@ -1,10 +1,10 @@
 # Genetik Algoritma (GA) ile Optimizasyon Problemlerine Çözüm
 
-Bu depo, doğal seçilim prensiplerini taklit ederek en iyi çözümü bulmayı amaçlayan güçlü bir arama buluşsalı olan **Genetik Algoritma (GA)**'nın Python ile yazılmış temel bir uygulamasını sunmaktadır. Bu algoritma, özellikle karmaşık optimizasyon problemlerinde geniş çözüm uzaylarını etkili bir şekilde keşfetmek için idealdir. Projenin ana uygulama kodu `Untitled7.ipynb` dosyasında yer almaktadır.
+Bu depo, doğal seçilim prensiplerini taklit ederek en iyi çözümü bulmayı amaçlayan güçlü bir arama buluşsalı olan **Genetik Algoritma (GA)**'nın Python ile yazılmış temel bir uygulamasını sunmaktadır. Bu algoritma, özellikle karmaşık optimizasyon problemlerinde geniş çözüm uzaylarını etkili bir şekilde keşfetmek için idealdir. Projenin ana uygulama kodu `ga-ile-optimizasyon.ipynb` dosyasında yer almaktadır.
 
 ## İçerik
 
-* `Untitled7.ipynb`: Genetik Algoritma'nın popülasyon oluşturma, uygunluk (fitness) hesaplama, seçilim, çaprazlama ve mutasyon gibi tüm temel aşamalarını içeren, adım adım uygulamanın gösterildiği ana Jupyter Notebook dosyasıdır.
+* `ga-ile-optimizasyon.ipynb`: Genetik Algoritma'nın popülasyon oluşturma, uygunluk (fitness) hesaplama, seçilim, çaprazlama ve mutasyon gibi tüm temel aşamalarını içeren, adım adım uygulamanın gösterildiği ana Jupyter Notebook dosyasıdır.
 
 ## Temel Özellikler (Çalışma Adımları)
 
